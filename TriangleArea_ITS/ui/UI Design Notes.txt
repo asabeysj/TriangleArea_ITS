@@ -1,0 +1,35 @@
+UI DESIGN NOTES – Triangle Area Intelligent Tutoring System (ITS)
+
+1. Purpose of the UI
+The user interface is designed to provide a simple yet modern and accessible tutoring
+environment for learners studying the concept of triangle area. The UI supports:
+- Input of base, height, and area
+- Conceptual support (perpendicular height)
+- Step-wise instructional feedback
+- SWRL-driven reasoning messages
+
+2. Why CustomTkinter was chosen
+CustomTkinter provides a modern look and feel compared to classic Tkinter:
+- Rounded corners
+- Colour themes
+- Consistent styling across operating systems
+- Higher readability and professional appearance for coursework submission
+
+3. Key Design Decisions
+- Input fields grouped logically for clarity
+- Buttons aligned horizontally for ease of access
+- Feedback box placed at the bottom for natural reading flow
+- Default light mode for clearer screenshots
+- Expandable window for scalability in future features
+
+4. Accessibility Notes
+- Larger fonts selected for readability
+- Buttons use high-contrast colours
+- Clear labels added to all input areas
+- Minimal cognitive load: only relevant controls visible
+
+5. Planned Improvements (Future Work)
+- Add instructional diagrams
+- Implement real-time validation of entries
+- Add colour-coded feedback (green for correct, orange for hints, red for errors)
+- Support dynamic resizing and responsive layout
